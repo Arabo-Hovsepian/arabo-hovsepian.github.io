@@ -1,0 +1,8 @@
+baseURL: https://arabo-hovsepian.github.io/
+locale: en-US
+title: Arabo Hovsepian
+timeZone: America/Los_Angeles
+theme: [ PaperMod ]
+caches:
+  images:
+    dir: :cacheDir/images
