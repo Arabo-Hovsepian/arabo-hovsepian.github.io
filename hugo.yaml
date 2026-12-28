@@ -22,7 +22,7 @@ menus:
       pageRef: /search
       weight: 20
     - name: Looking for a wife
-      pageRef: /courtship
+      pageRef: /looking-for-a-wife
       weight: 30
 
 pagination:

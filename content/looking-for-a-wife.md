@@ -1,7 +1,6 @@
 ---
 title: "Looking for a wife"
 description: "A slightly unusual page with a serious purpose."
-url: "/courtship/"
 hideMeta: true
 disableShare: true
 searchHidden: true
