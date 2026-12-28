@@ -1,4 +1,4 @@
-{{- /* Checklist from the page's `requirements`; the message button appears once all are ticked. */ -}}
+{{- /* Checklist from the page's `requirements`; the Facebook link appears once all are ticked. */ -}}
 <div class="requirements">
   {{- range .Page.Params.requirements }}
   <label><input type="checkbox" autocomplete="off"> <span>{{ . | markdownify }}</span></label>
@@ -6,7 +6,8 @@
   <p class="requirements-status" aria-live="polite"></p>
   <div class="requirements-message" hidden>
     <p>Well, this is getting interesting. Send me a message and tell me a little about yourself and your faith.</p>
-    <a class="button" href="{{ .Get "message" }}" target="_blank" rel="noopener noreferrer">Message me on Facebook</a>
+    <a class="button" href="{{ .Get "profile" }}" target="_blank" rel="noopener noreferrer">My Facebook profile</a>
+    <p><small>Please add me as a friend first, then send the message. Otherwise I might not see it.</small></p>
   </div>
 </div>
 <script>

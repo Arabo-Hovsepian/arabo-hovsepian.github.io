@@ -14,6 +14,7 @@ requirements:
   - "I'm family oriented."
   - "I find you attractive. *(You handle your half, I'll handle mine.)*"
   - "I'm open to sarcasm and a bit of annoyance. *(For the sake of love, of course.)*"
+  - "I'm ready to go on an in-person date after a week of messaging at most."
 ---
 
 Yes, this is a real page, and yes, I'm serious. Mostly.
@@ -26,4 +27,4 @@ If you'd like to know how I think, my [posts](/posts/) are a good place to start
 
 Tick the ones that are true for you.
 
-{{< requirements message="https://m.me/arabo.hovsepian.9" >}}
+{{< requirements profile="https://www.facebook.com/arabo.hovsepian.9" >}}
