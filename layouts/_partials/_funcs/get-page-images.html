@@ -1,0 +1,15 @@
+{{- /* Link preview image: the post's own `images`, else a generated title card, else the site default. */ -}}
+{{- $imgs := slice }}
+{{- if and .IsPage (eq .Section "posts") (not .Params.images) }}
+  {{- $font := resources.Get "cards/Lato-Bold.ttf" }}
+  {{- $size := cond (gt (strings.RuneCount .Title) 40) 72 80 }}
+  {{- $title := images.Text .Title (dict "font" $font "size" $size "linespacing" 24 "color" "#ffffff" "x" 100 "y" 275 "aligny" "center") }}
+  {{- $name := images.Text site.Title (dict "font" $font "size" 36 "color" "#dadadb" "x" 100 "y" 520) }}
+  {{- $card := (resources.Get "cards/background.jpg").Filter $title $name }}
+  {{- $imgs = $imgs | append (dict "Image" $card "RelPermalink" $card.RelPermalink "Permalink" $card.Permalink) }}
+{{- else }}
+  {{- range .Params.images | default (first 1 (site.Params.images | default slice)) }}
+    {{- $imgs = $imgs | append (dict "RelPermalink" (relURL .) "Permalink" (absURL .)) }}
+  {{- end }}
+{{- end }}
+{{- return $imgs }}
