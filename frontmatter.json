@@ -5,7 +5,7 @@
   "frontMatter.preview.host": "http://localhost:1313",
   "frontMatter.templates.prefix": "",
   "frontMatter.global.timezone": "America/Los_Angeles",
-  "frontMatter.taxonomy.dateFormat": "yyyy-MM-dd'T'HH:mm:ssxxx",
+  "frontMatter.taxonomy.dateFormat": "yyyy-MM-dd",
   "frontMatter.content.pageFolders": [
     {
       "title": "Posts",

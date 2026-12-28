@@ -1,0 +1,5 @@
+/* Profile sits above the posts instead of filling the screen */
+.main .profile {
+    min-height: 320px;
+    margin-bottom: var(--gap);
+}

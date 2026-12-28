@@ -6,3 +6,46 @@ theme: [ PaperMod ]
 caches:
   images:
     dir: :cacheDir/images
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+menus:
+  main:
+    - name: Archive
+      pageRef: /archives
+    - name: Search
+      pageRef: /search
+
+pagination:
+  pagerSize: 5
+
+params:
+  author: Arabo Hovsepian
+  images: [images/profile.jpg] # link preview picture
+  ShowReadingTime: true
+  ShowPageNums: true
+  ShowBreadCrumbs: true
+
+  homeInfoParams:
+    Title: Arabo Hovsepian
+
+  profileMode:
+    enabled: false
+    title: "Greetings, the name's Arabo"
+    subtitle: "An imperfect servant of God who does a bit of everything"
+    imageUrl: images/profile.webp
+    imageTitle: Arabo Hovsepian
+    imageWidth: 120
+    imageHeight: 120
+
+  socialIcons:
+    - name: github
+      url: https://github.com/arabo-hovsepian
+    - name: linkedin
+      url: https://www.linkedin.com/in/arabohovsepian/
+    - name: facebook
+      url: https://www.facebook.com/arabo.hovsepian.9
