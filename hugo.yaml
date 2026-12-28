@@ -25,6 +25,7 @@ pagination:
 
 params:
   author: Arabo Hovsepian
+  description: "The personal blog of Arabo Hovsepian: reflections, poems and short notes on faith, beauty, cooking and everyday life."
   images: [images/profile.jpg] # link preview picture
   ShowReadingTime: true
   ShowPageNums: true
