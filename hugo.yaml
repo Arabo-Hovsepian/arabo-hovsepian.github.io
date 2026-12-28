@@ -30,6 +30,8 @@ params:
   ShowReadingTime: true
   ShowPageNums: true
   ShowBreadCrumbs: true
+  ShowShareButtons: true
+  ShareButtons: ["linkedin", "facebook"]
 
   homeInfoParams:
     Title: Arabo Hovsepian
