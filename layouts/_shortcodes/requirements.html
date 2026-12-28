@@ -1,0 +1,24 @@
+{{- /* Checklist from the page's `requirements`; the message button appears once all are ticked. */ -}}
+<div class="requirements">
+  {{- range .Page.Params.requirements }}
+  <label><input type="checkbox" autocomplete="off"> <span>{{ . | markdownify }}</span></label>
+  {{- end }}
+  <p class="requirements-status" aria-live="polite"></p>
+  <div class="requirements-message" hidden>
+    <p>Well, this is getting interesting. Send me a message and tell me a little about yourself and your faith.</p>
+    <a class="button" href="{{ .Get "message" }}" target="_blank" rel="noopener noreferrer">Message me on Facebook</a>
+  </div>
+</div>
+<script>
+  (() => {
+    const root = document.querySelector('.requirements');
+    const boxes = [...root.querySelectorAll('input')];
+    const update = () => {
+      const done = boxes.filter((b) => b.checked).length;
+      root.querySelector('.requirements-status').textContent = `${done} of ${boxes.length}`;
+      root.querySelector('.requirements-message').hidden = done < boxes.length;
+    };
+    root.addEventListener('change', update);
+    update();
+  })();
+</script>

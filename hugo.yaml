@@ -17,8 +17,13 @@ menus:
   main:
     - name: Archive
       pageRef: /archives
+      weight: 10
     - name: Search
       pageRef: /search
+      weight: 20
+    - name: Looking for a wife
+      pageRef: /courtship
+      weight: 30
 
 pagination:
   pagerSize: 5
