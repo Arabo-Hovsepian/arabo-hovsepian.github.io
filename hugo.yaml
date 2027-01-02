@@ -51,9 +51,11 @@ params:
     imageHeight: 120
 
   socialIcons:
-    - name: github
-      url: https://github.com/arabo-hovsepian
-    - name: linkedin
-      url: https://www.linkedin.com/in/arabohovsepian/
     - name: facebook
       url: https://www.facebook.com/arabo.hovsepian.9
+    - name: instagram
+      url: https://www.instagram.com/photosastory
+    - name: linkedin
+      url: https://www.linkedin.com/in/arabohovsepian/
+    - name: github
+      url: https://github.com/arabo-hovsepian
